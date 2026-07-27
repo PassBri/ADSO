@@ -1,0 +1,50 @@
+EggChecker — API completa del proyecto (Autenticación, Inventario,
+Producción, Ventas, Inteligencia Artificial)
+GA7-220501096-AA5-EV03
+
+Repositorio remoto (GitHub) — mismo repositorio construido en las
+evidencias AA5-EV01 (autenticación) y AA5-EV02 (testing con Postman),
+ahora ampliado con los cuatro módulos restantes del proyecto:
+
+
+Nota: el nombre del repositorio remoto se conserva (eggchecker-auth-api)
+por continuidad del historial de commits entre evidencias; el paquete
+local se renombró a "eggchecker-api" en package.json para reflejar que
+ya no es solo el módulo de autenticación.
+
+------------------------------------------------------------
+Nota de entrega
+------------------------------------------------------------
+El proyecto incluido en esta carpeta comprimida ya se encuentra
+inicializado como repositorio Git local (carpeta oculta .git/, dentro de
+eggchecker-api/), con el historial completo de commits de las tres
+evidencias:
+
+  AA5-EV01 (servicio de autenticación):
+    1. chore: inicializar servicio web con Express y configuración base
+    2. feat: repositorio de usuarios (tabla USUARIO de eggchecker_db)
+    3. feat: lógica de negocio de registro e inicio de sesión
+    4. feat: controlador, rutas y validación de entrada del módulo auth
+    5. docs: documentar diseño, contratos de la API y guía de ejecución
+    6. docs: agregar enlace del repositorio remoto e instrucciones de publicación
+
+  AA5-EV02 (testing con Postman):
+    7. test: agregar coleccion de Postman y evidencia de ejecucion
+    8. docs: actualizar enlace del repositorio para incluir la evidencia AA5-EV02
+    9. docs: documentar el testing con Postman en el README
+
+  AA5-EV03 (API completa del proyecto):
+    10. feat: repositorios de las 13 tablas de eggchecker_db
+    11. feat: servicios, controladores y rutas de los módulos Inventario,
+        Produccion, Ventas e Inteligencia Artificial
+    12. docs: documentar la API completa en el README
+
+Para publicarlo en el repositorio remoto de GitHub indicado arriba,
+ejecutar desde la raíz del proyecto (eggchecker-api/):
+
+    git remote add origin 
+    git branch -M main
+    git push -u origin main
+
+Una vez publicado, el enlace anterior quedará activo con el historial
+completo de construcción de la API del proyecto EggChecker.

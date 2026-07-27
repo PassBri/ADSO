@@ -1,0 +1,41 @@
+EggChecker — Módulo de Inventario Web (Servlets + JSP)
+GA7-220501096-AA2-EV02
+
+Repositorio remoto (GitHub):
+
+
+------------------------------------------------------------
+Nota de entrega
+------------------------------------------------------------
+El proyecto incluido en esta carpeta comprimida ya se encuentra
+inicializado como repositorio Git local (carpeta oculta .git/), con
+el historial de commits del desarrollo del módulo:
+
+  1. chore: reutilizar capa de dominio del modulo de Inventario (AA2-EV01)
+  2. feat: servlets del modulo web de Inventario (GET/POST)
+  3. feat: vistas JSP y formularios HTML del modulo de Inventario
+  4. docs: documentar arquitectura web, formularios GET/POST, elementos JSP y guia de despliegue
+
+Para publicarlo en el repositorio remoto de GitHub indicado arriba,
+ejecutar desde la raíz del proyecto:
+
+    git remote add origin https://github.com/briansuarezacevedo/eggchecker-inventario-web.git
+    git branch -M main
+    git push -u origin main
+
+Una vez publicado, el enlace anterior quedará activo con el
+historial completo de construcción del módulo.
+
+------------------------------------------------------------
+Nota sobre la verificación del código
+------------------------------------------------------------
+Este módulo se desplegó en una instancia real de Apache Tomcat 10,
+conectada a una instancia real de MariaDB 10.11, y se probó de
+extremo a extremo con peticiones HTTP (curl) el flujo completo:
+crear categoría, registrar insumo, editar insumo, registrar
+movimientos de entrada y salida (incluyendo el rechazo de una salida
+que excede el stock disponible), consultar el historial de
+movimientos y eliminar (lógicamente) un insumo. Todo funcionó
+correctamente tras corregir un problema real de registro del driver
+JDBC en el classloader de Tomcat (documentado en la sección 8 del
+README.md).

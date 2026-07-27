@@ -1,0 +1,26 @@
+EggChecker — Testing de la API con Postman
+GA7-220501096-AA5-EV02
+
+Repositorio remoto (GitHub) — mismo repositorio del servicio construido
+en la evidencia AA5-EV01, ahora con la carpeta postman/ agregada:
+
+
+------------------------------------------------------------
+Nota de entrega
+------------------------------------------------------------
+El proyecto incluido en esta carpeta comprimida ya se encuentra
+inicializado como repositorio Git local (carpeta oculta .git/, dentro de
+eggchecker-auth-api/), con el historial de commits del servicio (AA5-EV01)
+más el commit correspondiente a esta evidencia (colección y entorno de
+Postman, reportes de ejecución con Newman).
+
+Para publicarlo en el repositorio remoto de GitHub indicado arriba,
+ejecutar desde la raíz del proyecto (eggchecker-auth-api/):
+
+    git remote add origin 
+    git branch -M main
+    git push -u origin main
+
+Una vez publicado, el enlace anterior quedará activo con el historial
+completo: construcción del servicio (AA5-EV01) y testing con Postman
+(AA5-EV02).

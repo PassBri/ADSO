@@ -1,0 +1,40 @@
+EggChecker — Módulo de Inventario en Java con JDBC
+GA7-220501096-AA2-EV01
+
+Repositorio remoto (GitHub):
+
+
+------------------------------------------------------------
+Nota de entrega
+------------------------------------------------------------
+El proyecto incluido en esta carpeta comprimida ya se encuentra
+inicializado como repositorio Git local (carpeta oculta .git/), con
+el historial de commits del desarrollo del módulo:
+
+  1. chore: inicializar proyecto Maven y estructura de la base de datos
+  2. feat: clases modelo y excepcion de negocio del modulo de Inventario
+  3. feat: conexion JDBC a eggchecker_db
+  4. feat: capa DAO con operaciones CRUD por JDBC
+  5. feat: servicio de negocio y aplicacion de consola del modulo de Inventario
+  6. docs: documentar arquitectura, estandares de codificacion y guia de ejecucion
+  7. chore: incluir driver JDBC como jar de referencia para compilar sin Maven
+
+Para publicarlo en el repositorio remoto de GitHub indicado arriba,
+ejecutar desde la raíz del proyecto:
+
+    git remote add origin https://github.com/briansuarezacevedo/eggchecker-inventario-java.git
+    git branch -M main
+    git push -u origin main
+
+Una vez publicado, el enlace anterior quedará activo con el
+historial completo de construcción del módulo.
+
+------------------------------------------------------------
+Nota sobre la verificación del código
+------------------------------------------------------------
+Este módulo fue compilado con javac y ejecutado contra una instancia
+real de MariaDB 10.11 durante su desarrollo (ver sección 7.3 del
+README.md), confirmando el funcionamiento correcto de las cuatro
+operaciones CRUD (inserción, consulta, actualización, eliminación)
+y de las reglas de negocio del módulo (control de stock, categorías
+únicas, eliminación lógica) a través de JDBC.

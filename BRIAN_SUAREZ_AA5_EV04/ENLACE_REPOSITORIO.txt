@@ -1,0 +1,26 @@
+EggChecker — Testing de la API del Proyecto con Postman
+GA7-220501096-AA5-EV04
+
+Repositorio remoto (GitHub) — mismo repositorio de las evidencias
+AA5-EV01, AA5-EV02 y AA5-EV03, ahora con la colección de Postman de
+la API completa del proyecto:
+
+
+------------------------------------------------------------
+Nota de entrega
+------------------------------------------------------------
+El proyecto incluido en esta carpeta comprimida ya se encuentra
+inicializado como repositorio Git local (carpeta oculta .git/, dentro
+de eggchecker-api/), con el historial completo de commits de las
+cuatro evidencias (AA5-EV01 a AA5-EV04).
+
+Para publicarlo en el repositorio remoto de GitHub indicado arriba,
+ejecutar desde la raíz del proyecto (eggchecker-api/):
+
+    git remote add origin 
+    git branch -M main
+    git push -u origin main
+
+Una vez publicado, el enlace anterior quedará activo con el historial
+completo: construcción de la API, testing del módulo de autenticación
+(AA5-EV02) y testing de la API completa del proyecto (AA5-EV04).

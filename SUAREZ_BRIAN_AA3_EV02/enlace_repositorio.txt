@@ -1,0 +1,9 @@
+Evidencia: GA7-220501096-AA3-EV01
+Autor: Brian Gonzalo Suárez Acevedo
+Proyecto: EggChecker
+Framework aplicado: Spring Boot + Spring Data JPA (Hibernate)
+
+Enlace del repositorio remoto (GitHub):
+
+
+
